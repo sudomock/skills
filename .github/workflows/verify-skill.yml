@@ -1,0 +1,24 @@
+# Once a day, check skills/sudomock/ against the skill SudoMock publishes.
+# The live index's digest must belong to the live skill.md, and splitting
+# that file must give back the files in this repository byte for byte.
+name: Verify the skill
+
+on:
+  schedule:
+    - cron: "41 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compare with the published skill
+        run: >-
+          python3 .github/scripts/sync_skill.py verify
+          https://sudomock.com/docs/.well-known/agent-skills/index.json
+          skills/sudomock

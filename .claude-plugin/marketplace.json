@@ -1,0 +1,17 @@
+{
+  "name": "sudomock",
+  "owner": {
+    "name": "SudoMock Labs",
+    "email": "hello@sudomock.com",
+    "url": "https://sudomock.com"
+  },
+  "description": "The SudoMock skill and the hosted SudoMock MCP server in one plugin: render artwork onto product mockups from your agent.",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "sudomock",
+      "source": "./",
+      "description": "The SudoMock skill and the hosted SudoMock MCP server in one plugin: render artwork onto product mockups from your agent."
+    }
+  ]
+}

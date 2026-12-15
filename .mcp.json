@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sudomock": {
+      "type": "http",
+      "url": "https://mcp.sudomock.com"
+    }
+  }
+}

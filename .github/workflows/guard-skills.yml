@@ -1,0 +1,20 @@
+# skills/sudomock/ is generated from the SudoMock documentation and every
+# sync overwrites it, so a pull request that edits it fails here.
+name: Guard the generated skill
+
+on:
+  pull_request:
+    paths:
+      - "skills/**"
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refuse edits to generated files
+        run: |
+          echo "::error::skills/sudomock/ is generated from https://sudomock.com/docs and the next sync overwrites any change made here. Report a problem to hello@sudomock.com."
+          exit 1

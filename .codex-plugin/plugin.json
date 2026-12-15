@@ -1,0 +1,42 @@
+{
+  "name": "sudomock",
+  "version": "1.0.0",
+  "description": "The SudoMock skill and the hosted SudoMock MCP server in one plugin: render artwork onto product mockups from your agent.",
+  "author": {
+    "name": "SudoMock Labs",
+    "email": "hello@sudomock.com",
+    "url": "https://sudomock.com"
+  },
+  "homepage": "https://sudomock.com/docs",
+  "repository": "https://github.com/sudomock/skills",
+  "license": "MIT",
+  "keywords": [
+    "sudomock",
+    "mockup",
+    "mockups",
+    "product-mockups",
+    "psd",
+    "print-on-demand",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "SudoMock",
+    "shortDescription": "SudoMock skill and MCP server",
+    "longDescription": "The SudoMock skill and the hosted SudoMock MCP server in one plugin: render artwork onto product mockups from your agent.",
+    "developerName": "SudoMock Labs",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://sudomock.com",
+    "supportURL": "https://sudomock.com/contact",
+    "privacyPolicyURL": "https://sudomock.com/legal/privacy",
+    "termsOfServiceURL": "https://sudomock.com/legal/terms",
+    "brandColor": "#0F172A",
+    "composerIcon": "./assets/sudomock.svg",
+    "logo": "./assets/sudomock.svg"
+  }
+}
