@@ -106,7 +106,19 @@ def bump(root: pathlib.Path) -> str:
     return new
 
 
+HOSTS = ("sudomock.com", "www.sudomock.com")
+
+
+def trusted(url: str) -> str:
+    """Only the SudoMock site over https, before and after any redirect."""
+    parts = urllib.parse.urlparse(url)
+    if parts.scheme != "https" or parts.hostname not in HOSTS:
+        sys.exit(f"refusing to fetch {url}: only https://sudomock.com is trusted")
+    return url
+
+
 def fetch(url: str) -> bytes:
+    trusted(url)
     # A fresh query string so a cached copy of one file is not compared
     # with a newer copy of the other.
     sep = "&" if "?" in url else "?"
@@ -115,6 +127,7 @@ def fetch(url: str) -> bytes:
         headers={"Cache-Control": "no-cache", "User-Agent": "sudomock-skills-verify"},
     )
     with urllib.request.urlopen(req, timeout=30) as res:
+        trusted(res.geturl())
         return res.read()
 
 

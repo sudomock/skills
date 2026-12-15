@@ -20,11 +20,7 @@ codex plugin add sudomock@sudomock
 
 Cursor:
 
-```
-cursor-agent plugin marketplace add https://github.com/sudomock/skills
-```
-
-Then pick `sudomock` from `/plugin`.
+In Cursor, open Customize, add the marketplace https://github.com/sudomock/skills, then install sudomock.
 
 Skill only, for any agent:
 
