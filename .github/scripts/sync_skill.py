@@ -65,7 +65,15 @@ def split(source: str) -> dict:
     return files
 
 
+NAME = re.compile(r"(SKILL|references/[a-z0-9][a-z0-9-]*)\.md")
+
+
 def write(files: dict, out: pathlib.Path) -> None:
+    root = out.resolve()
+    for path in files:
+        target = (out / path).resolve()
+        if not NAME.fullmatch(path) or root not in target.parents:
+            sys.exit(f"refusing to write {path}: it is not SKILL.md or references/<name>.md inside {out}")
     refs = out / "references"
     refs.mkdir(parents=True, exist_ok=True)
     for old in refs.glob("*.md"):
