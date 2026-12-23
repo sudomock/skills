@@ -19,8 +19,7 @@
   a check answers `429` with `Retry-After`.
 - **Promising a size before checking entitlements.** A trial account renders at
   most 1024 on the side `image_size` names, the width on a PSD render and the
-  longer side on a photo mockup render, and its output carries a watermark.
-  Leave `image_size` out
+  longer side on a photo mockup render. Leave `image_size` out
   and the render comes out at 1024; name a larger size and the request returns
   `402` with `OUTPUT_RESOLUTION_LIMIT`.
 - **Retrying a permanent error.** `LINKED_SMART_OBJECT_CONTENT_MISSING` is a

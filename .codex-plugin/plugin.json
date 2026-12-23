@@ -1,6 +1,6 @@
 {
   "name": "sudomock",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "The SudoMock skill and the hosted SudoMock MCP server in one plugin: render artwork onto product mockups from your agent.",
   "author": {
     "name": "SudoMock Labs",

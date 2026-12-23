@@ -69,8 +69,9 @@ credits with no credit card.
    key in the dashboard. Keys start with `sm_`.
 3. Confirm with `get_account` or `GET /api/v1/me`.
 
-Full-size output without a watermark comes with a plan or a first balance
-of $5 or more. Check the account before promising an output size.
+Renders carry no watermark on any account. Full-size output comes with a plan
+or a first balance of $5 or more. Check the account before promising an output
+size.
 
 ## Two ways in
 
@@ -193,7 +194,7 @@ seconds.
 - [ ] Async submits carry `is_async` and an `Idempotency-Key`
 - [ ] Webhook signatures are checked over the raw body, in constant time
 - [ ] `Retry-After` and the concurrency headers are read before a retry
-- [ ] Watermark and size limits were checked before promising an output size
+- [ ] Size limits were checked before promising an output size
 
 ## Resources
 
