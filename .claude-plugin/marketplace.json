@@ -6,7 +6,7 @@
     "url": "https://sudomock.com"
   },
   "description": "The SudoMock skill and the hosted SudoMock MCP server in one plugin: render artwork onto product mockups from your agent.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "plugins": [
     {
       "name": "sudomock",

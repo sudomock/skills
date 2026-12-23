@@ -42,6 +42,6 @@ automatically if the image is not suitable), background removal 5, seam fix
 
 ### When credits run out
 
-The API answers `402`. `credits_exhausted`: the free credits are spent; add a
-payment method or start a plan. `insufficient_balance`: the balance is spent;
-top up. Neither is worth retrying.
+The API answers `402`. `credits_exhausted`: the free credits are spent; add $5
+or start a plan. `insufficient_balance`: the balance is spent; top up. Neither
+is worth retrying.
